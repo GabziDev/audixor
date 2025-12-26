@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{TITLE}} | Audixor</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 15px;
+        list-style: none;
+    }
+
+    details summary {
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 25px;
+    }
+</style>
+<body>
+    <nav>
+        <h1>{{HEADER}}</h1>
+        <ul>
+            {{LINKS}}
+        </ul>
+    </nav>
+    <p>{{CONTENT}}</p>
+</body>
+</html>
